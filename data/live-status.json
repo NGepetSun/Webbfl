@@ -1,20 +1,20 @@
 {
   "version": 2,
-  "updated": "2026-12-23T07:55:08.691Z",
+  "updated": "2026-12-23T15:19:20.333Z",
   "total": 73,
   "checked": 73,
-  "failed": 73,
-  "unknown": 73,
+  "failed": 60,
+  "unknown": 60,
   "live": [],
   "channels": [
     {
       "name": "Ronny Bons",
       "id": "UCJTq8YQXj-2_BNgwis4SGsg",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.044Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:40.133Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Kepal XTube",
@@ -22,8 +22,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.040Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:39.598Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Alexa cihuyyy",
@@ -31,17 +31,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.111Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:48.569Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "bhinneka",
       "id": "UCXP0FETbRcnTUKfWKT3MMMQ",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.044Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:48.489Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Rigel",
@@ -49,17 +49,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.171Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:48.987Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "L666",
       "id": "UCfSzUAtec_V5wDcnhpO2BtQ",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.042Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:48.347Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "depoy",
@@ -67,8 +67,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.604Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:49.940Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Kyuzin",
@@ -76,17 +76,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.528Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:50.910Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "CingBakar",
       "id": "UCR2hk03Jzm54sPlFiKMlQ1g",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.553Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:59.101Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Dean Smithhh",
@@ -94,8 +94,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.538Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:58.514Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Vigovel",
@@ -103,8 +103,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.673Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:59.666Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "gennn",
@@ -112,8 +112,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.675Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:59.067Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "zaaar",
@@ -121,35 +121,35 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.980Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:00.808Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Lica",
       "id": "UCzRbDnymGdZ3Q76BH319FyQ",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:03.989Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:01.508Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "BIMA ALVAREZ",
       "id": "UC1m-4p7PSs-1R5pXeu5-zcg",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.054Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:09.095Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "KinKin",
       "id": "UCRZ68rP5E5JUVXlQDOQajSw",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.130Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:09.605Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "RachaelTv",
@@ -157,8 +157,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.119Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:00.652Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "amey",
@@ -166,8 +166,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.121Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:16:59.996Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "buaya kayang",
@@ -175,8 +175,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.426Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:10.136Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Asep Ongyn",
@@ -184,8 +184,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.564Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:00.948Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Moozzyy",
@@ -193,17 +193,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.529Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:11.183Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Moza ends u",
       "id": "UCoHosix7V3Zd411FgDsG3cg",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.572Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:11.663Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Cahya Dwi44",
@@ -211,8 +211,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.641Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:12.088Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Nathannidek",
@@ -220,8 +220,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.686Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:19.505Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "thoriqzi",
@@ -229,8 +229,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.871Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:20.516Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Idinzzz",
@@ -238,8 +238,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:04.973Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:19.787Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Cikko.",
@@ -247,17 +247,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.071Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:21.339Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "John",
       "id": "UCgrOxB6ZNPQeWJ1PpIHjXlQ",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.048Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:22.602Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Bengbeng",
@@ -265,17 +265,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.148Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:22.629Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "ROBBEYUU",
       "id": "UChQbgqNc8MARGDS17qmXiVw",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.169Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:26.466Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "supergarren",
@@ -283,8 +283,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.375Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:30.650Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Noahahay",
@@ -292,8 +292,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.453Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:30.757Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "elmiraa",
@@ -301,8 +301,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.552Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:31.350Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Eko D Libra",
@@ -310,8 +310,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.551Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:33.603Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Adittroll",
@@ -319,8 +319,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.590Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:33.595Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Dimas Prayoga Akbar",
@@ -328,8 +328,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.700Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:37.064Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Nanzzz",
@@ -337,8 +337,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.824Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:41.552Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "belum mandi",
@@ -346,8 +346,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:05.972Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:30.982Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "skytod",
@@ -355,8 +355,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.060Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:42.805Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "FRY PHENG",
@@ -364,8 +364,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.009Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:42.003Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "N3R0",
@@ -373,17 +373,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.137Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:47.549Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Biwaaa",
       "id": "UCjXtiMRdCpV7_PrC0wOyq7Q",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.210Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:45.743Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Dhann",
@@ -391,8 +391,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.323Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:51.037Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "VicToR eL Morvinho",
@@ -400,8 +400,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.420Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:51.975Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "gga",
@@ -409,8 +409,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.514Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:52.592Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Fajri",
@@ -418,17 +418,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.532Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:17:59.240Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "a bee gel",
       "id": "UCBu6n7CY3k_HdX8THmyEOEw",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.650Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:00.024Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Danny",
@@ -436,8 +436,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.657Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:06.201Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "deepannn",
@@ -445,8 +445,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.767Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:09.838Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "PJ Time",
@@ -454,17 +454,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.875Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:11.927Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "ValdiHEHE",
       "id": "UC8eyfUV6IsMjk4Sr3O-v_dw",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:06.961Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:09.441Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "DunZ",
@@ -472,8 +472,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.096Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:19.334Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Arss Sena",
@@ -481,8 +481,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.097Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:19.322Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "ZeFrowe",
@@ -490,8 +490,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.197Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:24.662Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "xJejeee",
@@ -499,8 +499,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.272Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:28.005Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "matthewah.",
@@ -508,8 +508,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.360Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:28.522Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Rebecca Raluna【 MaPle 】",
@@ -517,8 +517,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.407Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:30.804Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Aaannn",
@@ -526,8 +526,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.539Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:37.725Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Ernold Wednes",
@@ -535,8 +535,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.540Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:38.871Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Efrill Ryanda",
@@ -544,8 +544,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.643Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:43.781Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "steveninthesky",
@@ -553,8 +553,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.735Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:46.657Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Dina Clarity",
@@ -562,8 +562,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.869Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:47.578Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Alle’s Vellura",
@@ -571,8 +571,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:07.898Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:49.967Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Salmamanis",
@@ -580,8 +580,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.113Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:51.371Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Syacei",
@@ -589,8 +589,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.055Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:57.917Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Nejaaa",
@@ -598,8 +598,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.103Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:01.819Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Quinza Jeane",
@@ -607,8 +607,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.248Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:05.700Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "elvanprmn",
@@ -616,8 +616,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.315Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:06.813Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Wansuw",
@@ -625,8 +625,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.378Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:09.102Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "PaddanG",
@@ -634,8 +634,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.498Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:10.181Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "llolokkk",
@@ -643,8 +643,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.565Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:18:59.050Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "Blek Blekki",
@@ -652,8 +652,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.556Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:19.845Z",
+      "error": "no confirmable candidate"
     },
     {
       "name": "cyzarine",
@@ -661,8 +661,8 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-23T07:55:08.691Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-23T15:19:20.333Z",
+      "error": "no confirmable candidate"
     }
   ]
 }
