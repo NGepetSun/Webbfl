@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updated": "2026-12-24T20:07:44.519Z",
+  "updated": "2026-12-25T00:05:30.101Z",
   "total": 73,
   "checked": 73,
-  "failed": 61,
-  "unknown": 61,
+  "failed": 54,
+  "unknown": 54,
   "live": [],
   "channels": [
     {
@@ -13,7 +13,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:04:57.595Z",
+      "checkedAt": "2026-12-25T00:03:17.078Z",
       "source": "watch-confirmed"
     },
     {
@@ -22,7 +22,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:04:57.083Z",
+      "checkedAt": "2026-12-25T00:03:16.840Z",
       "error": "no confirmable candidate"
     },
     {
@@ -31,7 +31,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:06.162Z",
+      "checkedAt": "2026-12-25T00:03:24.649Z",
       "error": "no confirmable candidate"
     },
     {
@@ -40,7 +40,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:05.198Z",
+      "checkedAt": "2026-12-25T00:03:24.910Z",
       "source": "watch-confirmed"
     },
     {
@@ -49,7 +49,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:05.708Z",
+      "checkedAt": "2026-12-25T00:03:24.684Z",
       "error": "no confirmable candidate"
     },
     {
@@ -58,7 +58,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:04.943Z",
+      "checkedAt": "2026-12-25T00:03:24.502Z",
       "source": "watch-confirmed"
     },
     {
@@ -67,7 +67,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:07.994Z",
+      "checkedAt": "2026-12-25T00:03:26.535Z",
       "error": "no confirmable candidate"
     },
     {
@@ -76,7 +76,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:08.188Z",
+      "checkedAt": "2026-12-25T00:03:26.995Z",
       "error": "no confirmable candidate"
     },
     {
@@ -85,7 +85,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:15.078Z",
+      "checkedAt": "2026-12-25T00:03:33.311Z",
       "source": "watch-confirmed"
     },
     {
@@ -94,7 +94,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:16.067Z",
+      "checkedAt": "2026-12-25T00:03:34.312Z",
       "error": "no confirmable candidate"
     },
     {
@@ -103,7 +103,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:15.770Z",
+      "checkedAt": "2026-12-25T00:03:34.720Z",
       "error": "no confirmable candidate"
     },
     {
@@ -112,7 +112,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:17.663Z",
+      "checkedAt": "2026-12-25T00:03:34.160Z",
       "error": "no confirmable candidate"
     },
     {
@@ -121,7 +121,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:19.300Z",
+      "checkedAt": "2026-12-25T00:03:35.756Z",
       "error": "no confirmable candidate"
     },
     {
@@ -130,7 +130,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:19.464Z",
+      "checkedAt": "2026-12-25T00:03:36.910Z",
       "source": "watch-confirmed"
     },
     {
@@ -139,7 +139,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:25.296Z",
+      "checkedAt": "2026-12-25T00:03:43.153Z",
       "source": "watch-confirmed"
     },
     {
@@ -148,7 +148,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:27.151Z",
+      "checkedAt": "2026-12-25T00:03:43.528Z",
       "source": "watch-confirmed"
     },
     {
@@ -157,7 +157,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:17.520Z",
+      "checkedAt": "2026-12-25T00:03:35.724Z",
       "error": "no confirmable candidate"
     },
     {
@@ -166,7 +166,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:19.468Z",
+      "checkedAt": "2026-12-25T00:03:36.567Z",
       "source": "watch-confirmed"
     },
     {
@@ -175,7 +175,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:28.418Z",
+      "checkedAt": "2026-12-25T00:03:45.835Z",
       "error": "no confirmable candidate"
     },
     {
@@ -184,7 +184,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:19.490Z",
+      "checkedAt": "2026-12-25T00:03:36.011Z",
       "error": "no confirmable candidate"
     },
     {
@@ -193,7 +193,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:32.209Z",
+      "checkedAt": "2026-12-25T00:03:45.490Z",
       "error": "no confirmable candidate"
     },
     {
@@ -202,7 +202,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:32.959Z",
+      "checkedAt": "2026-12-25T00:03:46.073Z",
       "source": "watch-confirmed"
     },
     {
@@ -211,7 +211,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:30.159Z",
+      "checkedAt": "2026-12-25T00:03:46.566Z",
       "error": "no confirmable candidate"
     },
     {
@@ -220,7 +220,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:35.551Z",
+      "checkedAt": "2026-12-25T00:03:52.500Z",
       "error": "no confirmable candidate"
     },
     {
@@ -229,7 +229,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:37.680Z",
+      "checkedAt": "2026-12-25T00:03:53.046Z",
       "error": "no confirmable candidate"
     },
     {
@@ -238,7 +238,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:38.853Z",
+      "checkedAt": "2026-12-25T00:03:54.314Z",
       "error": "no confirmable candidate"
     },
     {
@@ -247,7 +247,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:40.716Z",
+      "checkedAt": "2026-12-25T00:03:55.655Z",
       "error": "no confirmable candidate"
     },
     {
@@ -256,7 +256,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:42.969Z",
+      "checkedAt": "2026-12-25T00:03:56.185Z",
       "error": "no confirmable candidate"
     },
     {
@@ -265,7 +265,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:43.644Z",
+      "checkedAt": "2026-12-25T00:03:55.777Z",
       "source": "watch-confirmed"
     },
     {
@@ -274,7 +274,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:42.442Z",
+      "checkedAt": "2026-12-25T00:03:59.043Z",
       "source": "watch-confirmed"
     },
     {
@@ -283,7 +283,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:48.281Z",
+      "checkedAt": "2026-12-25T00:04:02.290Z",
       "error": "no confirmable candidate"
     },
     {
@@ -292,17 +292,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:51.082Z",
+      "checkedAt": "2026-12-25T00:04:02.991Z",
       "error": "no confirmable candidate"
     },
     {
       "name": "elmiraa",
       "id": "UC8zU0IoT0C9DX2CS45i-YxA",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:50.181Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:05.623Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Eko D Libra",
@@ -310,7 +310,7 @@
       "state": "OFFLINE",
       "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:53.045Z",
+      "checkedAt": "2026-12-25T00:04:05.676Z",
       "source": "watch-confirmed"
     },
     {
@@ -319,7 +319,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:53.673Z",
+      "checkedAt": "2026-12-25T00:04:05.993Z",
       "error": "no confirmable candidate"
     },
     {
@@ -328,7 +328,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:55.741Z",
+      "checkedAt": "2026-12-25T00:04:09.389Z",
       "error": "no confirmable candidate"
     },
     {
@@ -337,7 +337,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:01.246Z",
+      "checkedAt": "2026-12-25T00:04:11.492Z",
       "error": "no confirmable candidate"
     },
     {
@@ -346,7 +346,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:05:50.356Z",
+      "checkedAt": "2026-12-25T00:04:03.201Z",
       "error": "no confirmable candidate"
     },
     {
@@ -355,7 +355,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:01.212Z",
+      "checkedAt": "2026-12-25T00:04:12.820Z",
       "error": "no confirmable candidate"
     },
     {
@@ -364,7 +364,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:06.073Z",
+      "checkedAt": "2026-12-25T00:04:14.748Z",
       "error": "no confirmable candidate"
     },
     {
@@ -373,17 +373,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:10.226Z",
+      "checkedAt": "2026-12-25T00:04:15.586Z",
       "error": "no confirmable candidate"
     },
     {
       "name": "Biwaaa",
       "id": "UCjXtiMRdCpV7_PrC0wOyq7Q",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:08.720Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:14.983Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Dhann",
@@ -391,7 +391,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:15.434Z",
+      "checkedAt": "2026-12-25T00:04:18.682Z",
       "error": "no confirmable candidate"
     },
     {
@@ -400,7 +400,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:19.501Z",
+      "checkedAt": "2026-12-25T00:04:21.196Z",
       "error": "no confirmable candidate"
     },
     {
@@ -409,7 +409,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:20.397Z",
+      "checkedAt": "2026-12-25T00:04:22.142Z",
       "error": "no confirmable candidate"
     },
     {
@@ -418,17 +418,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:25.897Z",
+      "checkedAt": "2026-12-25T00:04:23.955Z",
       "error": "no confirmable candidate"
     },
     {
       "name": "a bee gel",
       "id": "UCBu6n7CY3k_HdX8THmyEOEw",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:27.762Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:24.455Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Danny",
@@ -436,7 +436,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:28.733Z",
+      "checkedAt": "2026-12-25T00:04:25.203Z",
       "error": "no confirmable candidate"
     },
     {
@@ -445,35 +445,35 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:35.311Z",
+      "checkedAt": "2026-12-25T00:04:27.920Z",
       "error": "no confirmable candidate"
     },
     {
       "name": "PJ Time",
       "id": "UCKUAoZWFYyaBme-GEPUsLAA",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:38.334Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:32.922Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "ValdiHEHE",
       "id": "UC8eyfUV6IsMjk4Sr3O-v_dw",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:38.831Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:36.459Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "DunZ",
       "id": "UC95gQq1SmXLVprQ6j_eCk2Q",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:44.108Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:36.478Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Arss Sena",
@@ -481,7 +481,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:46.831Z",
+      "checkedAt": "2026-12-25T00:04:37.232Z",
       "error": "no confirmable candidate"
     },
     {
@@ -490,7 +490,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:47.634Z",
+      "checkedAt": "2026-12-25T00:04:35.333Z",
       "error": "no confirmable candidate"
     },
     {
@@ -499,7 +499,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:54.825Z",
+      "checkedAt": "2026-12-25T00:04:40.951Z",
       "error": "no confirmable candidate"
     },
     {
@@ -508,7 +508,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:57.528Z",
+      "checkedAt": "2026-12-25T00:04:43.509Z",
       "error": "no confirmable candidate"
     },
     {
@@ -517,7 +517,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:06:57.096Z",
+      "checkedAt": "2026-12-25T00:04:47.179Z",
       "error": "no confirmable candidate"
     },
     {
@@ -526,7 +526,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:02.821Z",
+      "checkedAt": "2026-12-25T00:04:52.948Z",
       "error": "no confirmable candidate"
     },
     {
@@ -535,7 +535,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:05.808Z",
+      "checkedAt": "2026-12-25T00:04:51.989Z",
       "error": "no confirmable candidate"
     },
     {
@@ -544,17 +544,17 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:06.645Z",
+      "checkedAt": "2026-12-25T00:04:49.591Z",
       "error": "no confirmable candidate"
     },
     {
       "name": "steveninthesky",
       "id": "UCjJLEC2D8RVnzQmc0BfktIA",
-      "state": "UNKNOWN",
-      "ok": false,
+      "state": "OFFLINE",
+      "ok": true,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:12.437Z",
-      "error": "no confirmable candidate"
+      "checkedAt": "2026-12-25T00:04:57.229Z",
+      "source": "watch-confirmed"
     },
     {
       "name": "Dina Clarity",
@@ -562,7 +562,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:16.707Z",
+      "checkedAt": "2026-12-25T00:05:01.210Z",
       "error": "no confirmable candidate"
     },
     {
@@ -571,7 +571,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:16.516Z",
+      "checkedAt": "2026-12-25T00:05:05.467Z",
       "error": "no confirmable candidate"
     },
     {
@@ -580,7 +580,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:16.714Z",
+      "checkedAt": "2026-12-25T00:05:01.639Z",
       "error": "no confirmable candidate"
     },
     {
@@ -589,7 +589,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:25.432Z",
+      "checkedAt": "2026-12-25T00:05:10.019Z",
       "error": "no confirmable candidate"
     },
     {
@@ -598,7 +598,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:25.108Z",
+      "checkedAt": "2026-12-25T00:05:11.525Z",
       "error": "no confirmable candidate"
     },
     {
@@ -607,7 +607,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:32.126Z",
+      "checkedAt": "2026-12-25T00:05:15.796Z",
       "error": "no confirmable candidate"
     },
     {
@@ -616,7 +616,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:35.324Z",
+      "checkedAt": "2026-12-25T00:05:20.118Z",
       "error": "no confirmable candidate"
     },
     {
@@ -625,7 +625,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:36.487Z",
+      "checkedAt": "2026-12-25T00:05:21.065Z",
       "error": "no confirmable candidate"
     },
     {
@@ -634,7 +634,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:35.286Z",
+      "checkedAt": "2026-12-25T00:05:24.242Z",
       "error": "no confirmable candidate"
     },
     {
@@ -643,7 +643,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:25.311Z",
+      "checkedAt": "2026-12-25T00:05:10.236Z",
       "error": "no confirmable candidate"
     },
     {
@@ -652,7 +652,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:44.518Z",
+      "checkedAt": "2026-12-25T00:05:27.737Z",
       "error": "no confirmable candidate"
     },
     {
@@ -661,7 +661,7 @@
       "state": "UNKNOWN",
       "ok": false,
       "live": false,
-      "checkedAt": "2026-12-24T20:07:44.095Z",
+      "checkedAt": "2026-12-25T00:05:30.101Z",
       "error": "no confirmable candidate"
     }
   ]
